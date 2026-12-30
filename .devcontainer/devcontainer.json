@@ -1,0 +1,15 @@
+{
+  "name": "Minecraft Mod Test",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts":,
+  "portsAttributes": {
+    "6080": {
+      "label": "Desktop (noVNC)",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y libgl1-mesa-dri mesa-utils"
+}
